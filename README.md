@@ -18,7 +18,7 @@ This repository documents my learning process — from understanding fundamental
 ```text
 my-learning-journey/
 │
-├── python-practice/
+├── 01-python-practice/
 │
 └── README.md
 ```

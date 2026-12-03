@@ -18,7 +18,9 @@ This repository documents my learning process — from understanding fundamental
 ```text
 my-learning-journey/
 │
-├── 01-python-practice/
+├── 01-python-practice/        → Python fundamentals, OOP, file handling, decorators
+├── 02-dsa_using_python/       → DSA implementations in Python (sorting, arrays, linked lists, stacks, queues)
+├── 03-dsa_using_c/            → DSA implementations in C (linked lists, stacks, queues, trees, sorting)
 │
 └── README.md
 ```
@@ -27,7 +29,7 @@ my-learning-journey/
 
 ## 🛠️ Tools & Technologies
 
-- **Languages:** Python, c
+- **Languages:** Python, C
 - **Environment:** Jupyter Notebook, VS Code, Git & GitHub
 
 ## 📈 Learning Philosophy

@@ -27,7 +27,7 @@ my-learning-journey/
 
 ## 🛠️ Tools & Technologies
 
-- **Languages:** Python
+- **Languages:** Python, c
 - **Environment:** Jupyter Notebook, VS Code, Git & GitHub
 
 ## 📈 Learning Philosophy
